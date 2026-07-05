@@ -1,0 +1,7 @@
+{
+  "name": "simples-chave-valor",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "react-vite"
+}

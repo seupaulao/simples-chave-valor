@@ -1,0 +1,90 @@
+.homePageContainer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: calc(100vh - 112px);
+  flex-direction: column;
+  padding: 20px 16px;
+}
+
+.homeCard {
+  width: 100%;
+  height: 640px;
+  max-width: 420px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 22px;
+  border-radius: 24px;
+  background: #ffffff;
+  box-shadow: 0 18px 40px rgba(17, 24, 39, 0.08);
+}
+
+.homeTitle {
+  margin: 0;
+  font-size: 28px;
+  text-align: center;
+}
+
+.homeLabelRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
+.homeLabel {
+  margin: 0;
+  color: #5f6368;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.homeCopyButton {
+  border: none;
+  background: transparent;
+  color: #3b82f6;
+  cursor: pointer;
+  font-size: 18px;
+  padding: 6px 8px;
+  border-radius: 10px;
+  transition: background 0.2s ease;
+}
+
+.homeCopyButton:hover {
+  background: rgba(59, 130, 246, 0.12);
+}
+
+.homeCopyButton:focus-visible {
+  outline: 2px solid #3b82f6;
+  outline-offset: 2px;
+}
+
+.homeInput {
+  width: 100%;
+  padding: 14px 16px;
+  border-radius: 14px;
+  border: 1px solid #e2e8f0;
+  background: #f8fafc;
+  color: #ff0000;
+  font-size: 18px;
+  box-sizing: border-box;
+  letter-spacing: 0.15em;
+}
+
+.homeInput:focus {
+  outline: none;
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 4px rgba(59, 130, 246, 0.12);
+}
+
+.homeButton {
+  font-size: 18px;
+  font-weight: 700;
+  --border-radius: 14px;
+  --padding-start: 24px;
+  --padding-end: 24px;
+  --padding-top: 14px;
+  --padding-bottom: 14px;
+}
+
